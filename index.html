@@ -1,0 +1,505 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Furni Home</title>
+    <!-- Favicon -->
+    <link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+    <!-- CSS Links -->
+    <!-- css -->
+    <link rel="stylesheet" href="src/output.css">
+    <!-- Fontawesome -->
+    <link rel="stylesheet" href="src/fontawesome/all.min.css">
+    <style>
+        @import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap");
+        *{
+            font-family: "Inter", sans-serif;
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden bg-[#eff2f1] text-[#2f2f2f]">
+    <script>
+        var product = [
+            {
+                img:`images/product-1.png`,
+                name:`Nordic Chair`,
+                prise:`$50.00`
+            },
+            {
+                img:`images/product-2.png`,
+                name:`Kruzo Aero Chair`,
+                prise:`$78.00`
+            },
+            {
+                img:`images/product-3.png`,
+                name:`Ergonomic Chair`,
+                prise:`$43.00`
+            }
+        ];
+    </script>
+    <header class="bg-radial from-[#396e5a] to-[#254639] text-white">
+        <nav class="py-6 w-[88%] m-auto flex items-center justify-between">
+            <a href="index.html" class="text-3xl font-semibold">Furni<span class="opacity-65">.</span></a>
+            <div class="md:flex max-md:hidden max-[800px]:scale-90 items-center  gap-15">
+                <ul class="flex gap-10 max-[800px]:gap-6 text-sm font-medium">
+                    <li><a href="index.html" class="relative max-[800px]:scale-90 pb-2.5 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1">Home</a></li>
+                    <li><a href="Pages/shop.html" class="relative max-[800px]:scale-90 pb-2.5 opacity-65 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1 after:origin-[left] after:scale-x-0 hover:after:scale-x-100 hover:after:origin-[right] hover:opacity-100 after:transition-all after:duration-300 transition-all duration-200">Shop</a></li>
+                    <li><a href="Pages/about.html" class="relative max-[800px]:scale-90 pb-2.5 opacity-65 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1 after:origin-[left] after:scale-x-0 hover:after:scale-x-100 hover:after:origin-[right] hover:opacity-100 after:transition-all after:duration-300 transition-all duration-200">About Us</a></li>
+                    <li><a href="Pages/services.html" class="relative max-[800px]:scale-90 pb-2.5 opacity-65 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1 after:origin-[left] after:scale-x-0 hover:after:scale-x-100 hover:after:origin-[right] hover:opacity-100 after:transition-all after:duration-300 transition-all duration-200">Services</a></li>
+                    <li><a href="Pages/blog.html" class="relative max-[800px]:scale-90 pb-2.5 opacity-65 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1 after:origin-[left] after:scale-x-0 hover:after:scale-x-100 hover:after:origin-[right] hover:opacity-100 after:transition-all after:duration-300 transition-all duration-200">Blog</a></li>
+                    <li><a href="Pages/contact.html" class="relative max-[800px]:scale-90 pb-2.5 opacity-65 after:content-[''] after:absolute after:bottom-0 after:right-0 after:bg-amber-400 after:w-full after:h-1 after:origin-[left] after:scale-x-0 hover:after:scale-x-100 hover:after:origin-[right] hover:opacity-100 after:transition-all after:duration-300 transition-all duration-200">Contact Us</a></li>
+                </ul>
+                <ul class="flex gap-8">
+                    <li class="relative after:content-[''] after:bg-amber-400 after:rounded-full after:w-full after:h-1 after:absolute after:-bottom-2 after:left-[0.7px] after:scale-x-0 hover:after:scale-100 after:transition-all after:duration-300 transition-all duration-200"><a href="" class=""><img src="images/user.svg" alt="user img" class="w-full"></a></li>
+                    <li class="relative after:content-[''] after:bg-amber-400 after:rounded-full after:w-full after:h-1 after:absolute after:-bottom-2 after:left-0.5 after:scale-x-0 hover:after:scale-100 after:transition-all after:duration-300 transition-all duration-200"><a href="Pages/cart.html" class=""><img src="images/cart.svg" alt="cart img" class="w-full"></a></li>
+                </ul>
+                
+            </div>
+            <!-- Nav Toggel -->
+            <span id="navToggel" class="md:hidden max-md:block p-2.5 cursor-pointer">
+                <i class="fa-solid fa-bars size-5"></i>
+            </span>
+        </nav>
+        <!-- Dropdwon nav menu -->
+        <div id="navMenu" class="px-10 pt-10 m-auto md:hidden max-md:block gap-15 scale-y-0 origin-top absolute top-24 right-0 left-0 z-20 bg-radial from-[#396e5a] to-[#254639] transition-all duration-300">
+            <ul class="flex flex-col text-sm font-medium">
+                <a href="index.html" class="w-full h-10 opacity-100">Home</a>
+                <a href="Pages/shop.html" class="w-full h-10 opacity-65 hover:opacity-100 z-30 transition-all duration-200">Shop</a>
+                <a href="Pages/about.html" class="w-full h-10 opacity-65 hover:opacity-100 z-30 transition-all duration-200">About Us</a>
+                <a href="Pages/services.html" class="w-full h-10 opacity-65 hover:opacity-100 z-30 transition-all duration-200">Services</a>
+                <a href="Pages/blog.html" class="w-full h-10 opacity-65 hover:opacity-100 z-30 transition-all duration-200">Blog</a>
+                <a href="Pages/contact.html" class="w-full h-10 opacity-65 hover:opacity-100 z-30 transition-all duration-200">Contact Us</a>
+            </ul>
+            <ul class="flex gap-8 my-5">
+                <li class="opacity-65 hover:opacity-100 transition-all duration-300"><a href="" class=""><img src="images/user.svg" alt="user img" class="w-full"></a></li>
+                <li class="opacity-65 hover:opacity-100 transition-all duration-300"><a href="../Pages/cart.html" class=""><img src="images/cart.svg" alt="cart img" class="w-full"></a></li>
+            </ul>
+            </div>
+            <script>
+                let navToggel = document.getElementById(`navToggel`);
+                let navMenu = document.getElementById(`navMenu`);
+
+                navToggel.onclick = () => {
+                    navMenu.classList.toggle(`scale-y-0`);
+                };
+
+            </script>
+        <!-- haro -->
+        <div class="w-[88%] m-auto flex md:flex-row max-md:flex-col justify-between items-center transition-all duration-300">
+            <div class="md:w-1/2 md:pt-0 max-md:w-full max-md:pt-10">
+                <h1 class="text-[40px]/tight font-bold mb-6 max-md:w-3/4">
+                    Modern Interior Design Studio
+                </h1>
+                <p class="text-[14.5px]/loose opacity-50 mb-6">
+                    Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam
+                    vulputate velit imperdiet dolor tempor tristique.
+                </p>
+                <div class="flex gap-2 max-[800px]:mb-5">
+                    <a href="Pages/shop.html"><button class="px-7 py-2.5 bg-[#f9bf29] border-2 border-[#f9bf29] text-black/70 font-semibold rounded-full hover:bg-[#ffc107] hover:border-[#ffc107] hover:text-black active:scale-95 transition-all duration-300">Shop Now</button></a>
+                    <a href="#"></a><button class="px-7 py-2.5 border-2 border-white/40 font-semibold rounded-full hover:border-white/80 active:scale-95 transition-all duration-300">Explore</button></a>
+                </div>
+            </div>
+            <div class="md:w-2/3 sm:w-full relative after:content-[''] after:absolute after:top-16 after:-right-15 after:w-55 after:h-55 after:bg-[url(../images/dots-light.svg)] after:bg-no-repeat after:bg-cover after:bg-center">
+                <img src="images/couch.png" alt="" class="z-10 w-full relative translate-x-1/9 translate-y-1/5">
+            </div>
+        </div>
+    </header>
+    <main>
+        <!-- Crafted -->
+        <section class="">
+            <div class="w-[88%] m-auto md:h-screen flex md:flex-row max-md:flex-col gap-2.5 items-center justify-center">
+                <div class="md:w-1/4 max-md:w-full">
+                    <h2 class="text-[2rem]/tight font-medium w-4/5 mb-6 max-md:pt-20">Crafted with excellent material.</h2>
+                    <p class="text-[14.5px]/loose opacity-65 mb-6">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique.</p>
+                    <div class="">
+                        <a href="Pages/shop.html" class="px-6 py-2.5 bg-[#2f2f2f] border-2 border-[#2f2f2f] text-white font-semibold rounded-full hover:bg-[#1f1f1f] hover:border-[#1f1f1f] active:scale-95 transition-all duration-300">Explore</a>
+                    </div>
+                </div>
+                <div class="md:w-3/4 max-md:w-full flex md:flex-row max-md:flex-col justify-center items-center gap-5 max-md:mt-10">
+                    <script>
+                        for (let i = 0; i < product.length; i++) {
+                            document.writeln(`
+                            <a href="Pages/shop.html" class="relative group md:w-4/12 max-md:w-8/12 flex flex-col justify-center items-center after:rounded-2xl p-3 after:content-[''] after:w-full after:h-3/4 after:bg-[#dce5e4] after:absolute after:scale-0 after:bottom-0 after:left-0 after:-z-20 after:origin-bottom hover:after:scale-100 after:transition-all after:duration-300">
+                                <img src="${product[i].img}" alt="Nordic Chair" class="w-full mb-10 group-hover:-translate-y-13 transition-all duration-300">
+                                <h3 class="text-lg">${product[i].name}</h3>
+                                <p class="font-bold text-lg mb-10">${product[i].prise}</p>
+                                <div class="w-9 h-9 rounded-full bg-[#2f2f2f] flex justify-center items-center -z-10 absolute bottom-1 left-1/2 -translate-x-4.5 opacity-0 group-hover:translate-y-4.5 group-hover:opacity-100 transition-all duration-300">
+                                    <img src="images/cross.svg" alt="cross">
+                                </div>
+                            </a>
+                            `)
+                        }
+                    </script>
+                </div>
+            </div>
+        </section>
+        <!-- Why Choose Us -->
+        <section class="">
+            <div class="w-[88%] mx-auto my-30 flex md:flex-row max-md:flex-col justify-between">
+                <div class="md:w-6/12 max-md:w-full">
+                    <div class="">
+                        <h2 class="text-[2rem]/tight font-medium w-4/5 mb-2">Why Choose Us</h2>
+                        <p class="text-[14.5px]/loose opacity-65 mb-6">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique.</p>
+                    </div>
+                    <div class="flex min-[500px]:flex-row max-[500px]:flex-col flex-wrap justify-center items-center">
+                        <!-- item-1 -->
+                        <div class="min-[500px]:w-1/2 max-[500px]:w-full gap-5 mb-5">
+                            <div class="w-16 relative after:content-[''] after:absolute after:bottom-0 after:right-3 after:w-8 after:h-8 after:bg-[#3b5d5033] after:rounded-full">
+                                <img src="images/truck.svg" alt="truck" class="">
+                            </div>
+                            <h2 class="text-sm mb-2 mt-5">Fast & Free Shipping</h2>
+                            <p class="text-sm/relaxed opacity-65">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate.</p>
+                        </div>
+                        <!-- item-2 -->
+                        <div class="min-[500px]:w-1/2 max-[500px]:w-full gap-5 mb-5">
+                            <div class="w-16 relative after:content-[''] after:absolute after:bottom-0 after:right-3 after:w-8 after:h-8 after:bg-[#3b5d5033] after:rounded-full">
+                                <img src="images/bag.svg" alt="truck" class="">
+                            </div>
+                            <h2 class="text-sm mb-2 mt-5">Easy to Shop</h2>
+                            <p class="text-sm/relaxed opacity-65">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate.</p>
+                        </div>
+                        <!-- item-3 -->
+                        <div class="min-[500px]:w-1/2 max-[500px]:w-full gap-5 mb-5">
+                            <div class="w-16 relative after:content-[''] after:absolute after:bottom-0 after:right-3 after:w-8 after:h-8 after:bg-[#3b5d5033] after:rounded-full">
+                                <img src="images/support.svg" alt="truck" class="">
+                            </div>
+                            <h2 class="text-sm mb-2 mt-5">24/7 Support</h2>
+                            <p class="text-sm/relaxed opacity-65">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate.</p>
+                        </div>
+                        <!-- item-4 -->
+                        <div class="min-[500px]:w-1/2 max-[500px]:w-full gap-5 mb-5">
+                            <div class="w-16 relative after:content-[''] after:absolute after:bottom-0 after:right-3 after:w-8 after:h-8 after:bg-[#3b5d5033] after:rounded-full">
+                                <img src="images/return.svg" class="">
+                            </div>
+                            <h2 class="text-sm mb-2 mt-5">Hassle Free Returns</h2>
+                            <p class="text-sm/relaxed opacity-65">Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="md:w-5/12 max-md:w-10/12 max-md:mx-auto max-md:mt-20 relative after:content-[''] after:absolute after:w-64 after:h-56 after:-z-10 after:-top-20 after:-left-20 after:bg-[url(../images/dots-yellow.svg)] after:bg-no-repeat">
+                    <img src="images/why-choose-us-img.jpg" alt="why-choose-us-img" class="w-full rounded-3xl">
+                </div>
+            </div>
+        </section>
+        <!-- Testimonials -->
+        <section class="bg-white text-center">
+            <!-- container -->
+            <h2 class="text-[2rem] font-medium pt-10">Testimonials</h2>
+            <div class="relative md:w-[80%] max-md:w-[95%] m-auto">
+                <!-- Arrow left -->
+                <div id="prev" class="w-12 h-12 z-10 group flex justify-center items-center bg-[#e6ebe8] hover:bg-[#dce1de] rounded-full absolute bottom-1/2 left-0 active:scale-95 transition-all duration-300">
+                    <i class="fa-solid fa-angle-left opacity-35 group-hover:opacity-55 transition-all duration-300"></i>
+                </div>
+                <!-- slider -->
+                <div class="max-w-full overflow-x-hidden">
+                    <!-- slides -->
+                    <div id="slides" class="w-full flex py-5">
+                        <!-- slide-1 -->
+                        <div class="min-w-full p-5 pt-0 text-center flex flex-col justify-center items-center">
+                            <p class="text-sm/loose opacity-65 md:w-[77%] max-md:w-full">“Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.”</p>
+                            <div class="min-[800px]:w-1/10 max-[800px]:w-2/10 my-5">
+                                <img src="images/person-1.jpg" alt="Testimonials-1" class="w-full rounded-full">
+                            </div>
+                            <h3 class="text-xl/relaxed font-bold opacity-65">Maria Jones</h3>
+                            <p class="text-xs/relaxed opacity-65">CEO, Co-Founder, XYZ Inc.</p>
+                        </div>
+                        <!-- slide-2 -->
+                        <div class="min-w-full p-5 pt-0 text-center flex flex-col justify-center items-center">
+                            <p class="text-sm/loose opacity-65 md:w-[77%] max-md:w-full">“Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant morbi tristique senectus. Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.”</p>
+                            <div class="min-[800px]:w-1/10 max-[800px]:w-2/10 my-5">
+                                <img src="images/person-2.jpg" alt="Testimonials-1" class="w-full rounded-full">
+                            </div>
+                            <h3 class="text-xl/relaxed font-bold opacity-65">John Smith</h3>
+                            <p class="text-xs/relaxed opacity-65">Marketing Manager</p>
+                        </div>
+                        <!-- slide-3 -->
+                        <div class="min-w-full p-5 pt-0 text-center flex flex-col justify-center items-center">
+                            <p class="text-sm/loose opacity-65 md:w-[77%] max-md:w-full">“Integer convallis volutpat dui quis scelerisque. Nullam ac aliquet velit. Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit.”</p>
+                            <div class="min-[800px]:w-1/10 max-[800px]:w-2/10 my-5">
+                                <img src="images/person-3.jpg" alt="Testimonials-1" class="w-full rounded-full">
+                            </div>
+                            <h3 class="text-xl/relaxed font-bold opacity-65">Sarah Lee</h3>
+                            <p class="text-xs/relaxed opacity-65">Product Designer</p>
+                        </div>
+                    </div>
+                    <!-- slides and -->
+                </div>
+                <!-- slider and -->
+                <!-- Arrow right -->
+                <div id="next" class="w-12 h-12 z-10 group flex justify-center items-center bg-[#e6ebe8] hover:bg-[#dce1de] rounded-full absolute bottom-1/2 right-0 active:scale-95 transition-all duration-300">
+                    <i class="fa-solid fa-angle-right opacity-35 group-hover:opacity-55 transition-all duration-300"></i>
+                </div>
+            </div>
+            <script>
+                let prev = document.getElementById(`prev`);
+                let next = document.getElementById(`next`);
+                let slides = document.getElementById(`slides`);
+                let items = Array.from(slides.children);
+                let total = items.length;
+                
+                let firstChild = items[0].cloneNode(true);
+                let lastChild = items[total - 1].cloneNode(true);
+                let isAnimation = false;
+                
+                slides.appendChild(firstChild);
+                slides.insertBefore(lastChild ,slides.firstElementChild)
+                
+                let index = 1;
+                slides.style.transform = `translateX(-${index * 100}%)`;
+    
+                // Auto play function
+                function autoPlay(){
+                    return setInterval(() => {
+                        if (isAnimation) return;
+                        isAnimation = true;
+                        index++;
+                        slides.classList.add(`transition-all` , `duration-500`)
+                        slides.style.transform = `translateX(-${index * 100}%)`;
+                        setTimeout(() => {
+                            if (index === 0){
+                                slides.classList.remove(`transition-all` , `duration-500`);
+                                index = total;
+                                slides.style.transform = `translateX(-${index * 100}%)`;
+                            } else if (index === total + 1){
+                                slides.classList.remove(`transition-all` , `duration-500`);
+                                index = 1;
+                                slides.style.transform = `translateX(-${index * 100}%)`;
+                            };
+                            isAnimation = false
+                        },500)
+                        clearInterval(auto);
+                    auto = autoPlay()},3500);
+                };
+                let auto = autoPlay();
+                // prev
+                prev.onclick = () => {
+                    if (isAnimation) return;
+                    isAnimation = true;
+                    index--;
+                    slides.classList.add(`transition-all` , `duration-500`)
+                    slides.style.transform = `translateX(-${index * 100}%)`;
+                    setTimeout(() => {
+                        if (index === 0){
+                            slides.classList.remove(`transition-all` , `duration-500`);
+                            index = total;
+                            slides.style.transform = `translateX(-${index * 100}%)`;
+                        } else if (index === total + 1){
+                            slides.classList.remove(`transition-all` , `duration-500`);
+                            index = 1;
+                            slides.style.transform = `translateX(-${index * 100}%)`;
+                        };
+                        isAnimation = false
+                    },500)
+                    clearInterval(auto);
+                    auto = autoPlay()
+                };
+                // next
+                next.onclick = () => {
+                    if (isAnimation) return;
+                    isAnimation = true;
+                    index++;
+                    slides.classList.add(`transition-all` , `duration-500`)
+                    slides.style.transform = `translateX(-${index * 100}%)`;
+                    setTimeout(() => {
+                        if (index === 0){
+                            slides.classList.remove(`transition-all` , `duration-500`);
+                            index = total;
+                            slides.style.transform = `translateX(-${index * 100}%)`;
+                        } else if (index === total + 1){
+                            slides.classList.remove(`transition-all` , `duration-500`);
+                            index = 1;
+                            slides.style.transform = `translateX(-${index * 100}%)`;
+                        };
+                        isAnimation = false
+                    },500)
+                    clearInterval(auto);
+                    auto = autoPlay()
+                };
+                // mouth hover
+                slides.addEventListener(`mouseover`, () => {
+                    clearInterval(auto);
+                });
+                slides.addEventListener(`mouseleave`, () => {
+                    auto = autoPlay();
+                });
+            </script>
+        </section>
+        <!-- Blog -->
+        <section class="pt-28 pb-48">
+            <div class="w-[88%] m-auto">
+                <div class="flex justify-between items-center mb-12">
+                    <h2 class="text-[2rem] font-medium">Recent Blog</h2>
+                    <a href="#" class="underline text-sm font-semibold">View All Posts</a>
+                </div>
+                <!-- items -->
+                <div class="flex md:flex-row max-md:flex-col gap-6">
+                    <!-- item-1 -->
+                    <div class="md:w-1/3 max-md:w-full flex flex-col gap-5">
+                        <a href="#">
+                            <img src="images/post-1.jpg" alt="grid-1" class="w-full rounded-3xl hover:opacity-65 transition-all duration-300">
+                        </a>
+                        <div class="ml-4">
+                            <h3 class="text-[16px] font-semibold mb-2"><a href="#">First Time Home Owner Ideas</a></h3>
+                            <p class="font-semibold text-sm">
+                                <span class="opacity-55">by</span>
+                                <a href="#">Kristin Watson</a>
+                                <span class="opacity-55">on</span>
+                                <a href="#">Dec 19, 2021</a>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- item-2 -->
+                    <div class="md:w-1/3 max-md:w-full flex flex-col gap-5">
+                        <a href="#">
+                            <img src="images/post-2.jpg" alt="grid-1" class="w-full rounded-3xl hover:opacity-65 transition-all duration-300">
+                        </a>
+                        <div class="ml-4">
+                            <h3 class="text-[16px] font-semibold mb-2"><a href="#">How To Keep Your Furniture Clean</a></h3>
+                            <p class="font-semibold text-sm">
+                                <span class="opacity-55">by</span>
+                                <a href="#">Robert Fox </a>
+                                <span class="opacity-55">on</span>
+                                <a href="#">Dec 15, 2021</a>
+                            </p>
+                        </div>
+                    </div>
+                    <!-- item-3 -->
+                    <div class="md:w-1/3 max-md:w-full flex flex-col gap-5">
+                        <a href="#">
+                            <img src="images/post-3.jpg" alt="grid-1" class="w-full rounded-3xl hover:opacity-65 transition-all duration-300">
+                        </a>
+                        <div class="ml-4">
+                            <h3 class="text-[16px] font-semibold mb-2"><a href="#">Small Space Furniture Apartment Ideas</a></h3>
+                            <p class="font-semibold text-sm">
+                                <span class="opacity-55">by</span>
+                                <a href="#">Kristin Watson</a>
+                                <span class="opacity-55">on</span>
+                                <a href="#">Dec 12, 2021</a>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="py-20 bg-white">
+        <div class="w-[88%] m-auto">
+            <div class="flex md:flex-row max-md:flex-col justify-between items-center relative">
+                <div class="md:w-1/2 max-md:w-full max-[770px]:mt-45 max-[500px]:mt-25 max-[400px]:mt-10">
+                    <h3 class="text-[#3b5d50] flex gap-1 items-center text-lg font-medium mb-3">
+                        <span><img src="images/envelope-outline.svg" alt="envelope-outline" class="w-full"></span>
+                        Subscribe to Newsletter
+                    </h3>
+                    <form class="flex flex-wrap min-[1035px]:justify-center  items-center gap-4 mb-20">
+                        <input type="text" class="w-55 h-12.5 p-2.5 rounded-xl text-sm text-[#212529] border border-[#dee2e6] focus:outline-none focus:border-[#3b5d50] focus:shadow-[0_1px_5px_rgba(0,0,0,0.2)] transition-all duration-300" placeholder="Enter Your Name">
+                        <input type="email" class="w-55 h-12.5 p-2.5 rounded-xl text-sm text-[#212529] border border-[#dee2e6] focus:outline-none focus:border-[#3b5d50] focus:shadow-[0_1px_5px_rgba(0,0,0,0.2)] transition-all duration-300" placeholder="Enter Your Email">
+                        <button type="submit" class="w-20 h-12.5 bg-[#3b5d50] rounded-xl flex justify-center items-center hover:bg-[#314d43] active:scale-95 transition-all duration-300">
+                            <span class="text-white ">
+                                <i class="fa fa-solid fa-paper-plane"></i>
+                            </span>
+                        </button>
+                    </form>
+                </div>
+                <div class="md:w-1/3 max-md:w-3/4 absolute right-0 -top-50">
+                    <img src="images/sofa.png" alt="sofa" class="w-full">
+                </div>
+            </div>
+            <div class="flex md:flex-row max-md:flex-col mb-12">
+                <div class="md:w-4/12 max-md:w-full">
+                    <h2 class="text-3xl text-[#3b5d50] font-medium mb-6">
+                        <a href="#">Furni.</a>
+                    </h2>
+                    <p class="text-sm/loose opacity-65 w-11/12 mb-5">
+                        Donec facilisis quam ut purus rutrum lobortis. Donec vitae odio quis nisl dapibus malesuada. Nullam ac aliquet velit. Aliquam vulputate velit imperdiet dolor tempor tristique. Pellentesque habitant
+                    </p>
+                    <!-- icons -->
+                    <div class="flex gap-2.5">
+                        <a href="#" class="size-10 rounded-full bg-[#dce5e4] text-[#3b5d50] flex justify-center items-center hover:bg-[#3b5d50] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="size-10 rounded-full bg-[#dce5e4] text-[#3b5d50] flex justify-center items-center hover:bg-[#3b5d50] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-twitter"></i>
+                        </a>
+                        <a href="#" class="size-10 rounded-full bg-[#dce5e4] text-[#3b5d50] flex justify-center items-center hover:bg-[#3b5d50] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="#" class="size-10 rounded-full bg-[#dce5e4] text-[#3b5d50] flex justify-center items-center hover:bg-[#3b5d50] hover:text-white transition-all duration-300">
+                            <i class="fa-brands fa-linkedin"></i>
+                        </a>
+                    </div>
+                </div>
+                <!-- links -->
+                <div class="md:w-8/12 max-md:w-full mt-14">
+                    <div class="text-sm flex flex-wrap max-md:gap-16">
+                        <ul class="md:w-1/4 max-md:w-2/5 flex flex-col gap-5">
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">About us</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Services</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Blog</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Contact us</a>
+                            </li>
+                        </ul>
+                        <ul class="md:w-1/4 max-md:w-2/5 flex flex-col gap-5">
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Support</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Knowledge base</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Live chat</a>
+                            </li>
+                        </ul>
+                        <ul class="md:w-1/4 max-md:w-2/5 flex flex-col gap-5">
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Jobs</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Our team</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Leadership</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Privacy Policy</a>
+                            </li>
+                        </ul>
+                        <ul class="md:w-1/4 max-md:w-2/5 flex flex-col gap-5">
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Nordic Chair</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Kruzo Aero</a>
+                            </li>
+                            <li>
+                                <a href="#" class="hover:opacity-55 transition-all duration-200">Ergonomic Chair</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <!-- Copyright -->
+            <div class="flex md:flex-row max-md:flex-col border-t border-[#dce5e4] pt-6 max-md:text-center">
+                <div class="md:w-1/2 max-md:w-full">
+                    <p class="text-sm mb-2.5"><span class="opacity-65">Copyright &copy;2026. All Rights Reserved. — Designed with love by</span> <a href="https://github.com/shiko552009" class="text-black/85 hover:opacity-55 transition-all duration-200">SHIKO</a></p>
+                    <p class="text-sm opacity-65">Distributed By ThemeWagon</p>
+                </div>
+                <div class="md:w-1/2 max-md:w-full flex md:justify-end max-md:justify-center gap-3.5">
+                    <a href="#" class="text-sm text-black/85 hover:opacity-55 transition-all duration-200">Terms & Conditions</a>
+                    <a href="#" class="text-sm text-black/85 hover:opacity-55 transition-all duration-200">Privacy Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <script src="src/fontawesome/all.min.js"></script>
+    <script src="JS/main.js"></script>
+</body>
+</html>
